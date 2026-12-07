@@ -1,0 +1,20 @@
+:root{--ink:#14213d;--muted:#5c6b80;--line:#dfe4ec;--accent:#c1121f;--bg:#f7f8fa}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 "Segoe UI",Tahoma,"Noto Sans Arabic",Arial,sans-serif}
+header{background:var(--ink);color:#fff;padding:22px 20px}
+header .wrap{display:flex;gap:14px;align-items:center;flex-wrap:wrap;justify-content:space-between}
+header a{color:#fff;text-decoration:none;font-weight:700}
+nav a{color:#e8ecf3;margin:0 8px;font-size:15px;font-weight:600}
+.wrap{max-width:860px;margin:0 auto}
+main{padding:24px 20px 60px}
+article{background:#fff;border:1px solid var(--line);border-radius:10px;padding:26px 28px;margin-bottom:26px}
+article[dir=ltr]{font-size:16px}
+h1{font-size:26px;margin:0 0 4px;border-bottom:3px solid var(--accent);display:inline-block;padding-bottom:4px}
+h2{font-size:19px;margin:26px 0 6px}
+.meta{color:var(--muted);font-size:14px;margin:6px 0 18px}
+ul{padding-inline-start:22px}
+li{margin:4px 0}
+.box{background:#fff6f6;border:1px solid #f1c9cc;border-radius:8px;padding:14px 16px}
+.btn{display:inline-block;background:var(--accent);color:#fff;padding:9px 16px;border-radius:6px;text-decoration:none;font-weight:700;margin:4px 0}
+footer{color:var(--muted);font-size:14px;text-align:center;padding:0 20px 30px}
+a{color:#0b5cad}
